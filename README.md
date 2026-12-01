@@ -49,6 +49,22 @@ A real-time attendance system built with a five-member team. Led the team and ma
 
 Technologies: AWS, EC2, RDS, VPC, IAM.
 
+### [Micromouse RL Pathfinding](https://github.com/FechL/RL-pathfinding) — 2026
+
+Reinforcement learning · Robot simulation.
+
+A Webots micromouse that explores mazes with LiDAR and depth-first search, using Q-learning and deep reinforcement learning to drive between targets.
+
+Technologies: Python, Webots, Q-learning, Double DQN.
+
+### [Oil Palm Health Detection](https://github.com/FechL/sawit-health-detection) — 2026
+
+Ultrasonic sensing · Machine learning.
+
+A system for early signs of oil palm disease: a Python application processes ultrasonic signals from a WisBlock RAK4631 sensor setup and predicts the disease stage.
+
+Technologies: Python, LightGBM, Wavelets, RAK4631.
+
 ### [Air Quality & ISPA Analysis Pipeline](https://github.com/iqqy-x/PID-Air-Quality) — 2025
 
 Data engineering & dashboard development.
@@ -56,6 +72,14 @@ Data engineering & dashboard development.
 A Python / PostgreSQL ETL pipeline and Streamlit dashboard exploring Indonesian air quality trends and their relationship with ISPA prevalence.
 
 Technologies: Python, PostgreSQL, Streamlit, ETL.
+
+### [MATLAB Audio Denoising](https://github.com/FechL/MATLAB-audio-denoising) — 2025
+
+Audio signal processing.
+
+Background noise reduction for voice recordings using FFT-based spectral subtraction, with time and frequency visualisations and SNR evaluation.
+
+Technologies: MATLAB, FFT, Signal Processing.
 
 ### [ROS 2 Learning](https://github.com/FechL/ros2-learning) — 2024
 
@@ -104,7 +128,7 @@ Technologies: ROS 2, Robotics, Mentorship.
 
 ## Education
 
-**Brawijaya University** — Bachelor of Engineering, Computer Engineering. August 2023–present, Malang, East Java. GPA: **3.86 / 4.00**.
+**Brawijaya University** — Bachelor of Computer Science, Computer Engineering. August 2023–present, Malang, East Java. GPA: **3.86 / 4.00**.
 
 ## Teams & community
 
@@ -179,9 +203,9 @@ Open [localhost:5173](http://localhost:5173).
 - `img/organizations/`: locally stored Experience logos with their sources documented in the folder README; the IYAC logo is supplied by the portfolio owner.
 - `SKILL.md`: simple terminal design guidance referencing the active components in `../english-tracker/`. Content updates preserve the design.
 
-The overview tab is rendered from HTML and JavaScript; this Markdown file is not fetched into the page. The README tab contains an introduction card with an Education section, including the university, degree, description, and GPA. The Education date/location line is omitted, and GPA sits beside the degree, wrapping naturally on narrow screens. Two compact panels sit side by side below it: Selected repositories lists linked project names with a topic icon for each, and Professional experience lists organization logos and names with links to the Experience tab. Certifications remains in a separate card. Continuous learning, Teams & community, and the closing contact message are omitted from the README tab; team details remain in Experience. The sidebar contains Profile, Contact & social, and Toolbox & skills.md; the Focus card has been removed. On screens up to 900px, cards appear in this order: Profile, README (including Education), Selected repositories, Professional experience, Certifications, Contact & social, and Toolbox & skills.md. The DOM moves the existing Profile card at the breakpoint to keep reading and keyboard order consistent; the desktop sidebar is restored on wider screens. The website’s technical skills catalog is in Toolbox, with PID Control and Gemini API omitted; there is no separate Technical skills card. About & skills is no longer a separate tab. Projects and professional experience share the same data across the overview and their dedicated tabs.
+The overview tab is rendered from HTML and JavaScript; this Markdown file is not fetched into the page. The README tab contains an introduction card, followed by two two-column rows: Education and Professional experience, then Selected repositories and Certifications. The Education card includes the university logo and name, degree, description, and GPA; its date/location line is omitted, and GPA wraps naturally beside the degree. Professional experience lists organization logos and names with links to the Experience tab. Selected repositories lists linked project names with a topic icon for each, and Certifications shows the issuer logo beside each entry. Continuous learning, Teams & community, and the closing contact message are omitted from the README tab; team details remain in Experience. The sidebar contains Profile, Contact & social, and Toolbox & skills.md; the Focus card has been removed. On screens up to 900px, cards appear in this order: Profile, README, Education, Professional experience, Selected repositories, Certifications, Contact & social, and Toolbox & skills.md. The DOM moves the existing Profile card at the breakpoint to keep reading and keyboard order consistent; the desktop sidebar is restored on wider screens. The website’s technical skills catalog is in Toolbox, with PID Control and Gemini API omitted; there is no separate Technical skills card. About & skills is no longer a separate tab. Projects and professional experience share the same data across the overview and their dedicated tabs.
 
-Appearance settings offer 14 themes, four fonts, and text sizes from 90% to 130%, stored in `fawwas-theme`, `fawwas-font`, and `fawwas-font-size`. Hash links support direct navigation and browser history; legacy `#portfolio`, `#about`, and `#contact` links remain supported. `#about` opens the Education section inside the README card, and `#technical-skills` opens Toolbox.
+Appearance settings offer 14 themes, four fonts, and text sizes from 90% to 130%, stored in `fawwas-theme`, `fawwas-font`, and `fawwas-font-size`. Hash links support direct navigation and browser history; legacy `#portfolio`, `#about`, and `#contact` links remain supported. `#about` opens the Education card, and `#technical-skills` opens Toolbox.
 
 Content is based on `2026_3.tex`. The supplied CV has an inconsistent AWS re/Start date range, so the site describes that program without asserting the range.
 

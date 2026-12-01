@@ -14,3 +14,15 @@ Local logo assets for the Experience tab and the README tab experience list. Six
 The IYAC logo, `indonesian-youth-aerospace-community.jpeg`, was supplied locally by the portfolio owner and replaces the previous neutral building icon. Its organization page is [Indonesian Youth Aerospace Community on LinkedIn](https://www.linkedin.com/company/indonesian-youth-aerospace-community/posts/).
 
 Icons are served from this directory. The live site does not request remote logo services or hotlink these source URLs. Komdigi uses a dark tile because its source mark is white; the other marks use a white tile so they remain legible across themes.
+
+Certification issuer icons for the README tab were downloaded on 2026-12-01.
+
+| Asset | Issuer | Download URL |
+| --- | --- | --- |
+| `aws.png` | AWS | [Touch icon](https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png) |
+| `bnsp.png` | BNSP | [Favicon](https://bnsp.go.id/assets/images/favicon.png) |
+| `coursera.ico` | Coursera | [Favicon](https://www.coursera.org/favicon.ico) |
+| `digitalent.ico` | Digitalent | [Favicon](https://digitalent.komdigi.go.id/favicon.ico) |
+| `dicoding.ico` | Dicoding | [Favicon](https://www.dicoding.com/favicon.ico) |
+
+The Education card icon, `brawijaya.png` (32×32), was downloaded on 2026-12-01 from the [Universitas Brawijaya favicon](https://ub.ac.id/favicon.ico).
