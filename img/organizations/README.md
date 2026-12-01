@@ -1,6 +1,6 @@
 # Organization icons
 
-Local logo assets for the Experience tab. Six logos were downloaded on 2026-11-22; the IYAC logo was provided by the portfolio owner. Original brand colors and artwork are preserved. Brand marks belong to their respective organizations; no endorsement is implied.
+Local logo assets for the Experience tab and the README tab experience list. Six logos were downloaded on 2026-11-22; the IYAC logo was provided by the portfolio owner. Original brand colors and artwork are preserved. Brand marks belong to their respective organizations; no endorsement is implied.
 
 | Asset | Organization | Source page | Download URL |
 | --- | --- | --- | --- |
